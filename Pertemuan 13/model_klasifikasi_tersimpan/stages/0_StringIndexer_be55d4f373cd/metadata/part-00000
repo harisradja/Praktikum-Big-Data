@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1797166347150,"sparkVersion":"3.5.9","uid":"StringIndexer_be55d4f373cd","paramMap":{"outputCol":"kategori_idx","inputCol":"kategori"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_be55d4f373cd__output","stringOrderType":"frequencyDesc"}}
